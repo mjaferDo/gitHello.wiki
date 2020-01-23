@@ -1,2 +1,2 @@
 # Introduction
-A new wiki page
+An intro to the project.
